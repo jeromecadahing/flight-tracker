@@ -699,3 +699,48 @@ Forecast needs at least 3 days of prices — keep it running.
 
 GOOD: this is at or near the lowest price in the last two weeks.
 
+===== 2026-11-28 15:52 UTC =====
+
+Cheapest London to USA today (2026-11-28) for 2026-12-28 returning 2027-01-04:
+  GBP 542  Delta  LHR-BOS  (direct)
+
+  Top 10 cheapest:
+   1. GBP 542    Delta                        LHR-BOS          direct
+   2. GBP 588    Austrian                     LHR-VIE-EWR      1 stop(s)
+   3. GBP 601    SWISS                        LHR-ZRH-BOS      1 stop(s)
+   4. GBP 610    Lufthansa                    LHR-FRA-BOS      1 stop(s)
+   5. GBP 620    SWISS                        LCY-ZRH-BOS      1 stop(s)
+   6. GBP 626    SWISS                        LGW-ZRH-BOS      1 stop(s)
+   7. GBP 628    SWISS                        LHR-ZRH-BOS      1 stop(s)
+   8. GBP 653    Virgin Atlantic              LHR-BOS          direct
+   9. GBP 654    American                     LHR-RDU-MIA      1 stop(s)
+  10. GBP 674    United                       LHR-EWR          direct
+
+History: 1 day(s), low 542, high 542
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2026-11-28) for 2026-12-28 returning 2027-01-04:
+  GBP 40  Ryanair  STN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 40     Ryanair                      STN-DUB          direct
+   2. GBP 41     Ryanair                      STN-DUB          direct
+   3. GBP 44     Ryanair                      STN-DUB          direct
+   4. GBP 54     Ryanair                      LTN-DUB          direct
+   5. GBP 54     Ryanair                      STN-DUB          direct
+   6. GBP 55     Ryanair                      STN-DUB          direct
+   7. GBP 55     Ryanair                      LGW-DUB          direct
+   8. GBP 57     Ryanair                      LGW-DUB          direct
+   9. GBP 60     Ryanair                      STN-DUB          direct
+  10. GBP 61     Ryanair                      LGW-DUB          direct
+
+History: 1 day(s), low 40, high 40
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
