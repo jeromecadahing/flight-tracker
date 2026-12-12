@@ -1,87 +1,74 @@
 {
  "us": {
-  "checked_on": "2026-12-11",
-  "travel_date": "2027-01-10",
-  "return_date": "2027-01-17",
+  "checked_on": "2026-12-12",
+  "travel_date": "2027-01-11",
+  "return_date": "2027-01-18",
   "currency": "GBP",
   "flights": [
    {
-    "price": 486,
+    "price": 450,
     "airline": "Tap Air Portugal",
-    "flight_numbers": "TP 1329, TP 211",
+    "flight_numbers": "TP 1331, TP 211",
     "route": "LGW-OPO-EWR",
     "to": "EWR",
     "to_name": "Newark Liberty International Airport",
-    "departs": "2027-01-10 09:05",
-    "arrives": "2027-01-11 22:55",
+    "departs": "2027-01-11 21:35",
+    "arrives": "2027-01-12 21:30",
     "stops": 1,
-    "duration_min": 2570,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "duration_min": 1735,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
-    "price": 489,
+    "price": 501,
     "airline": "SWISS",
-    "flight_numbers": "LX 345, LX 16",
-    "route": "LHR-ZRH-JFK",
+    "flight_numbers": "LX 461, LX 18",
+    "route": "LCY-ZRH-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 09:15",
+    "arrives": "2027-01-11 20:30",
+    "stops": 1,
+    "duration_min": 975,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 505,
+    "airline": "Iberia",
+    "flight_numbers": "IB 984, IB 325",
+    "route": "LGW-MAD-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 06:00",
-    "arrives": "2027-01-10 13:15",
+    "departs": "2027-01-11 11:35",
+    "arrives": "2027-01-11 19:15",
     "stops": 1,
-    "duration_min": 735,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "duration_min": 760,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
-    "price": 495,
-    "airline": "British Airways + American",
-    "flight_numbers": "BA 2037, AA 1896, AA 1216",
-    "route": "LGW-MCO-CLT-EWR",
+    "price": 505,
+    "airline": "SWISS",
+    "flight_numbers": "LX 431, LX 18",
+    "route": "LGW-ZRH-EWR",
     "to": "EWR",
     "to_name": "Newark Liberty International Airport",
-    "departs": "2027-01-10 11:15",
-    "arrives": "2027-01-11 15:59",
-    "stops": 2,
-    "duration_min": 2024,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 495,
-    "airline": "British Airways + American",
-    "flight_numbers": "BA 2037, AA 1647, AA 1216",
-    "route": "LGW-MCO-CLT-EWR",
-    "to": "EWR",
-    "to_name": "Newark Liberty International Airport",
-    "departs": "2027-01-10 11:15",
-    "arrives": "2027-01-11 15:59",
-    "stops": 2,
-    "duration_min": 2024,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "departs": "2027-01-11 08:35",
+    "arrives": "2027-01-11 20:30",
+    "stops": 1,
+    "duration_min": 1015,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 518,
-    "airline": "SWISS",
-    "flight_numbers": "LX 465, LX 16",
-    "route": "LCY-ZRH-JFK",
+    "airline": "Finnair",
+    "flight_numbers": "AY 1340, AY 15",
+    "route": "LHR-HEL-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 17:55",
-    "arrives": "2027-01-11 13:15",
+    "departs": "2027-01-11 07:30",
+    "arrives": "2027-01-11 19:05",
     "stops": 1,
-    "duration_min": 1460,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 519,
-    "airline": "KLM",
-    "flight_numbers": "KL 1016, KL 617",
-    "route": "LHR-AMS-BOS",
-    "to": "BOS",
-    "to_name": "Boston Logan International Airport",
-    "departs": "2027-01-10 20:25",
-    "arrives": "2027-01-11 19:01",
-    "stops": 1,
-    "duration_min": 1656,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "duration_min": 995,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -90,11 +77,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 09:05",
-    "arrives": "2027-01-10 12:25",
+    "departs": "2027-01-11 09:05",
+    "arrives": "2027-01-11 12:25",
     "stops": 0,
     "duration_min": 500,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -103,11 +90,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 10:10",
-    "arrives": "2027-01-10 13:30",
+    "departs": "2027-01-11 10:10",
+    "arrives": "2027-01-11 13:30",
     "stops": 0,
     "duration_min": 500,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -116,11 +103,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 11:25",
-    "arrives": "2027-01-10 14:45",
+    "departs": "2027-01-11 11:35",
+    "arrives": "2027-01-11 14:55",
     "stops": 0,
     "duration_min": 500,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -129,11 +116,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 15:50",
-    "arrives": "2027-01-10 19:10",
+    "departs": "2027-01-11 15:50",
+    "arrives": "2027-01-11 19:10",
     "stops": 0,
     "duration_min": 500,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -142,11 +129,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 20:10",
-    "arrives": "2027-01-10 23:30",
+    "departs": "2027-01-11 20:10",
+    "arrives": "2027-01-11 23:30",
     "stops": 0,
     "duration_min": 500,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 522,
@@ -155,11 +142,24 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 16:35",
-    "arrives": "2027-01-10 19:59",
+    "departs": "2027-01-11 16:35",
+    "arrives": "2027-01-11 19:59",
     "stops": 0,
     "duration_min": 504,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 523,
+    "airline": "United",
+    "flight_numbers": "UA 123",
+    "route": "LHR-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 08:00",
+    "arrives": "2027-01-11 10:55",
+    "stops": 0,
+    "duration_min": 475,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 523,
@@ -168,11 +168,63 @@
     "route": "LHR-EWR",
     "to": "EWR",
     "to_name": "Newark Liberty International Airport",
-    "departs": "2027-01-10 12:00",
-    "arrives": "2027-01-10 15:15",
+    "departs": "2027-01-11 12:00",
+    "arrives": "2027-01-11 15:15",
     "stops": 0,
     "duration_min": 495,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 523,
+    "airline": "United",
+    "flight_numbers": "UA 905",
+    "route": "LHR-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 09:10",
+    "arrives": "2027-01-11 12:40",
+    "stops": 0,
+    "duration_min": 510,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 523,
+    "airline": "United",
+    "flight_numbers": "UA 147",
+    "route": "LHR-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 12:50",
+    "arrives": "2027-01-11 16:20",
+    "stops": 0,
+    "duration_min": 510,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 523,
+    "airline": "United",
+    "flight_numbers": "UA 921",
+    "route": "LHR-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 18:00",
+    "arrives": "2027-01-11 21:30",
+    "stops": 0,
+    "duration_min": 510,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+   },
+   {
+    "price": 523,
+    "airline": "United",
+    "flight_numbers": "UA 15",
+    "route": "LHR-EWR",
+    "to": "EWR",
+    "to_name": "Newark Liberty International Airport",
+    "departs": "2027-01-11 15:10",
+    "arrives": "2027-01-11 18:45",
+    "stops": 0,
+    "duration_min": 515,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 525,
@@ -181,37 +233,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 10:35",
-    "arrives": "2027-01-10 13:29",
+    "departs": "2027-01-11 10:15",
+    "arrives": "2027-01-11 13:15",
     "stops": 0,
-    "duration_min": 474,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 525,
-    "airline": "British Airways",
-    "flight_numbers": "BA 173",
-    "route": "LHR-JFK",
-    "to": "JFK",
-    "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 11:20",
-    "arrives": "2027-01-10 14:25",
-    "stops": 0,
-    "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 525,
-    "airline": "British Airways",
-    "flight_numbers": "BA 115",
-    "route": "LHR-JFK",
-    "to": "JFK",
-    "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 14:15",
-    "arrives": "2027-01-10 17:20",
-    "stops": 0,
-    "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "duration_min": 480,
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 525,
@@ -220,11 +246,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 15:35",
-    "arrives": "2027-01-10 18:40",
+    "departs": "2027-01-11 15:35",
+    "arrives": "2027-01-11 18:40",
     "stops": 0,
     "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    },
    {
     "price": 525,
@@ -233,37 +259,11 @@
     "route": "LHR-JFK",
     "to": "JFK",
     "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 17:00",
-    "arrives": "2027-01-10 20:05",
+    "departs": "2027-01-11 17:00",
+    "arrives": "2027-01-11 20:05",
     "stops": 0,
     "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 525,
-    "airline": "British Airways",
-    "flight_numbers": "BA 179",
-    "route": "LHR-JFK",
-    "to": "JFK",
-    "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 18:05",
-    "arrives": "2027-01-10 21:10",
-    "stops": 0,
-    "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
-   },
-   {
-    "price": 525,
-    "airline": "British Airways",
-    "flight_numbers": "BA 183",
-    "route": "LHR-JFK",
-    "to": "JFK",
-    "to_name": "John F. Kennedy International Airport",
-    "departs": "2027-01-10 19:20",
-    "arrives": "2027-01-10 22:25",
-    "stops": 0,
-    "duration_min": 485,
-    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTEwagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMTdqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
+    "link": "https://www.google.com/travel/flights?hl=en&gl=uk&curr=GBP&tfs=CBwQAhp4EgoyMDI3LTAxLTExagcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZcgcIARIDSkZLcgcIARIDRVdScgcIARIDQk9TcgcIARIDT1JEcgcIARIDTUlBcgcIARIDTUNPcgcIARIDTEFYGngSCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNFV1JqBwgBEgNCT1NqBwgBEgNPUkRqBwgBEgNNSUFqBwgBEgNNQ09qBwgBEgNMQVhyBwgBEgNMSFJyBwgBEgNMR1dyBwgBEgNTVE5yBwgBEgNMVE5yBwgBEgNMQ1lAAUgBcAGYAQE&tfu=EgIIAQ"
    }
   ]
  },
