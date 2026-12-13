@@ -1309,3 +1309,48 @@ GOOD: this is at or near the lowest price in the last two weeks.
 
   (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
 No flights found for that date on any of those routes. Try another --date or different airports with --to.
+===== 2026-12-13 22:23 UTC =====
+
+Cheapest London to USA today (2026-12-13) for 2027-01-12 returning 2027-01-19:
+  GBP 379  Tap Air Portugal  LGW-OPO-LIS-EWR  (2 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 379    Tap Air Portugal             LGW-OPO-LIS-EWR  2 stop(s)
+   2. GBP 395    Tap Air Portugal             LGW-OPO-LIS-JFK  2 stop(s)
+   3. GBP 395    Tap Air Portugal             LGW-OPO-LIS-JFK  2 stop(s)
+   4. GBP 420    Tap Air Portugal             LHR-LIS-JFK      1 stop(s)
+   5. GBP 421    Tap Air Portugal             LGW-OPO-LIS-MIA  2 stop(s)
+   6. GBP 432    ITA                          LHR-FCO-JFK      1 stop(s)
+   7. GBP 450    Tap Air Portugal             LGW-OPO-EWR      1 stop(s)
+   8. GBP 464    ITA                          LCY-LIN-FCO-JFK  2 stop(s)
+   9. GBP 465    Tap Air Portugal             LHR-LIS-EWR      1 stop(s)
+  10. GBP 500    Icelandair                   LHR-KEF-BOS      1 stop(s)
+
+History: 1 day(s), low 379, high 379
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2026-12-13) for 2027-01-12 returning 2027-01-19:
+  GBP 30  Ryanair  LGW-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 30     Ryanair                      LGW-DUB          direct
+   2. GBP 30     Ryanair                      STN-DUB          direct
+   3. GBP 30     Ryanair                      STN-DUB          direct
+   4. GBP 30     Ryanair                      STN-DUB          direct
+   5. GBP 30     Ryanair                      LGW-DUB          direct
+   6. GBP 31     Ryanair                      LGW-DUB          direct
+   7. GBP 31     Ryanair                      LTN-DUB          direct
+   8. GBP 31     Ryanair                      LGW-DUB          direct
+   9. GBP 31     Ryanair                      LGW-DUB          direct
+  10. GBP 32     Ryanair                      STN-DUB          direct
+
+History: 1 day(s), low 30, high 30
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
