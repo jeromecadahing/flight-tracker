@@ -1404,3 +1404,28 @@ GOOD: this is at or near the lowest price in the last two weeks.
 
   (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
 No flights found for that date on any of those routes. Try another --date or different airports with --to.
+===== 2026-12-16 17:39 UTC =====
+
+Cheapest London to USA today (2026-12-16) for 2027-01-15 returning 2027-01-22:
+  GBP 448  ITA  LHR-FCO-JFK  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 448    ITA                          LHR-FCO-JFK      1 stop(s)
+   2. GBP 472    Scandinavian Airlines        LHR-OSL-EWR      1 stop(s)
+   3. GBP 496    Lufthansa City Airlines + Lu LHR-FRA-JFK      1 stop(s)
+   4. GBP 505    Iberia                       LGW-MAD-JFK      1 stop(s)
+   5. GBP 514    Aer Lingus                   LHR-SNN-BOS      1 stop(s)
+   6. GBP 521    SWISS + Lufthansa            LCY-ZRH-MUC-EWR  2 stop(s)
+   7. GBP 523    Virgin Atlantic              LHR-JFK          direct
+   8. GBP 523    Delta                        LHR-JFK          direct
+   9. GBP 523    Virgin Atlantic              LHR-JFK          direct
+  10. GBP 523    Virgin Atlantic              LHR-JFK          direct
+
+History: 1 day(s), low 448, high 448
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+  (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
+No flights found for that date on any of those routes. Try another --date or different airports with --to.
