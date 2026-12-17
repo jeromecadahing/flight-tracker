@@ -1429,3 +1429,8 @@ GOOD: this is at or near the lowest price in the last two weeks.
 
   (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
 No flights found for that date on any of those routes. Try another --date or different airports with --to.
+===== 2026-12-17 13:52 UTC =====
+  (no flights found for LHR,LGW,STN,LTN,LCY to JFK,EWR,BOS,ORD,MIA,MCO,LAX)
+No flights found for that date on any of those routes. Try another --date or different airports with --to.
+  (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
+No flights found for that date on any of those routes. Try another --date or different airports with --to.
