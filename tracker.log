@@ -1434,3 +1434,48 @@ No flights found for that date on any of those routes. Try another --date or dif
 No flights found for that date on any of those routes. Try another --date or different airports with --to.
   (no flights found for LHR,LGW,STN,LTN,LCY to BCN,FCO,LIS,CDG,AMS,DUB,ATH)
 No flights found for that date on any of those routes. Try another --date or different airports with --to.
+===== 2026-12-18 13:28 UTC =====
+
+Cheapest London to USA today (2026-12-18) for 2027-01-17 returning 2027-01-24:
+  GBP 411  Aer Lingus  LHR-DUB-JFK  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 411    Aer Lingus                   LHR-DUB-JFK      1 stop(s)
+   2. GBP 411    KLM + Delta                  LHR-AMS-JFK      1 stop(s)
+   3. GBP 411    Iberia                       LHR-MAD-JFK      1 stop(s)
+   4. GBP 412    Aer Lingus                   LHR-DUB-BOS      1 stop(s)
+   5. GBP 418    Iberia                       LGW-MAD-JFK      1 stop(s)
+   6. GBP 419    Aer Lingus                   LHR-DUB-EWR      1 stop(s)
+   7. GBP 429    British Airways              LHR-JFK          direct
+   8. GBP 429    American                     LHR-JFK          direct
+   9. GBP 429    British Airways              LHR-JFK          direct
+  10. GBP 429    American                     LHR-JFK          direct
+
+History: 1 day(s), low 411, high 411
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2026-12-18) for 2027-01-17 returning 2027-01-24:
+  GBP 30  Ryanair  STN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 30     Ryanair                      STN-DUB          direct
+   2. GBP 33     Ryanair                      STN-DUB          direct
+   3. GBP 38     Ryanair                      LGW-DUB          direct
+   4. GBP 38     Ryanair                      LTN-DUB          direct
+   5. GBP 41     Ryanair                      LGW-DUB          direct
+   6. GBP 41     Ryanair                      STN-DUB          direct
+   7. GBP 45     Ryanair                      STN-DUB          direct
+   8. GBP 51     Wizz Air                     LTN-BCN          direct
+   9. GBP 52     Ryanair                      LTN-DUB          direct
+  10. GBP 53     Ryanair                      LTN-DUB          direct
+
+History: 1 day(s), low 30, high 30
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
