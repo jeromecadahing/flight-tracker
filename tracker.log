@@ -1479,3 +1479,48 @@ Forecast needs at least 3 days of prices — keep it running.
 
 GOOD: this is at or near the lowest price in the last two weeks.
 
+===== 2026-12-19 12:51 UTC =====
+
+Cheapest London to USA today (2026-12-19) for 2027-01-18 returning 2027-01-25:
+  GBP 382  Lufthansa  LHR-FRA-JFK  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 382    Lufthansa                    LHR-FRA-JFK      1 stop(s)
+   2. GBP 383    Lufthansa + United           LHR-FRA-EWR      1 stop(s)
+   3. GBP 411    United                       LHR-EWR          direct
+   4. GBP 411    KLM                          LHR-AMS-JFK      1 stop(s)
+   5. GBP 411    Aer Lingus                   LHR-DUB-EWR      1 stop(s)
+   6. GBP 411    Iberia                       LHR-MAD-JFK      1 stop(s)
+   7. GBP 416    Air Dolomiti + Lufthansa     LCY-FRA-JFK      1 stop(s)
+   8. GBP 418    Iberia                       LGW-MAD-JFK      1 stop(s)
+   9. GBP 429    American                     LHR-JFK          direct
+  10. GBP 429    American                     LHR-JFK          direct
+
+History: 1 day(s), low 382, high 382
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2026-12-19) for 2027-01-18 returning 2027-01-25:
+  GBP 30  Ryanair  STN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 30     Ryanair                      STN-DUB          direct
+   2. GBP 31     Ryanair                      LTN-DUB          direct
+   3. GBP 32     Ryanair                      LGW-DUB          direct
+   4. GBP 32     Ryanair                      LTN-DUB          direct
+   5. GBP 32     Ryanair                      LTN-DUB          direct
+   6. GBP 32     Ryanair                      LGW-DUB          direct
+   7. GBP 33     Ryanair                      LGW-DUB          direct
+   8. GBP 33     Ryanair                      STN-DUB          direct
+   9. GBP 37     Ryanair                      STN-DUB          direct
+  10. GBP 41     Ryanair                      LGW-DUB          direct
+
+History: 1 day(s), low 30, high 30
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
