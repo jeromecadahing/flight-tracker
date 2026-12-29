@@ -1929,3 +1929,48 @@ Forecast needs at least 3 days of prices — keep it running.
 
 GOOD: this is at or near the lowest price in the last two weeks.
 
+===== 2026-12-29 15:30 UTC =====
+
+Cheapest London to USA today (2026-12-29) for 2027-01-28 returning 2027-02-04:
+  GBP 377  SWISS + United  LHR-ZRH-EWR  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 377    SWISS + United               LHR-ZRH-EWR      1 stop(s)
+   2. GBP 377    SWISS                        LHR-ZRH-EWR      1 stop(s)
+   3. GBP 377    SWISS                        LHR-ZRH-EWR      1 stop(s)
+   4. GBP 389    SWISS                        LCY-ZRH-EWR      1 stop(s)
+   5. GBP 400    British Airways + Iberia     LGW-ALC-MAD-JFK  2 stop(s)
+   6. GBP 411    United                       LHR-EWR          direct
+   7. GBP 411    United                       LHR-EWR          direct
+   8. GBP 411    United                       LHR-EWR          direct
+   9. GBP 411    United                       LHR-EWR          direct
+  10. GBP 411    United                       LHR-EWR          direct
+
+History: 1 day(s), low 377, high 377
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2026-12-29) for 2027-01-28 returning 2027-02-04:
+  GBP 32  Ryanair  STN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 32     Ryanair                      STN-DUB          direct
+   2. GBP 32     Ryanair                      STN-DUB          direct
+   3. GBP 34     Ryanair                      LGW-DUB          direct
+   4. GBP 34     Ryanair                      STN-DUB          direct
+   5. GBP 36     Ryanair                      LTN-DUB          direct
+   6. GBP 40     Ryanair                      LGW-DUB          direct
+   7. GBP 41     Ryanair                      LGW-DUB          direct
+   8. GBP 41     Ryanair                      LGW-DUB          direct
+   9. GBP 42     Ryanair                      STN-DUB          direct
+  10. GBP 43     Ryanair                      LTN-DUB          direct
+
+History: 1 day(s), low 32, high 32
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
