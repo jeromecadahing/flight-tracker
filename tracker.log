@@ -2064,3 +2064,48 @@ Forecast needs at least 3 days of prices — keep it running.
 
 GOOD: this is at or near the lowest price in the last two weeks.
 
+===== 2027-01-01 15:27 UTC =====
+
+Cheapest London to USA today (2027-01-01) for 2027-01-31 returning 2027-02-07:
+  GBP 378  SWISS  LHR-ZRH-JFK  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 378    SWISS                        LHR-ZRH-JFK      1 stop(s)
+   2. GBP 378    SWISS                        LHR-ZRH-JFK      1 stop(s)
+   3. GBP 384    Lufthansa                    LHR-FRA-JFK      1 stop(s)
+   4. GBP 397    Brussels Airlines + United   LHR-BRU-EWR      1 stop(s)
+   5. GBP 412    United                       LHR-EWR          direct
+   6. GBP 412    United                       LHR-EWR          direct
+   7. GBP 413    Air France + Delta           LGW-CDG-BOS-EWR  2 stop(s)
+   8. GBP 414    British Airways              LHR-JFK          direct
+   9. GBP 414    American                     LHR-JFK          direct
+  10. GBP 414    British Airways              LHR-JFK          direct
+
+History: 1 day(s), low 378, high 378
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2027-01-01) for 2027-01-31 returning 2027-02-07:
+  GBP 37  Ryanair  LTN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 37     Ryanair                      LTN-DUB          direct
+   2. GBP 38     Ryanair                      STN-DUB          direct
+   3. GBP 39     Ryanair                      STN-DUB          direct
+   4. GBP 40     Ryanair                      STN-DUB          direct
+   5. GBP 48     Ryanair                      LTN-DUB          direct
+   6. GBP 48     Wizz Air                     LTN-BCN          direct
+   7. GBP 50     Ryanair                      LGW-DUB          direct
+   8. GBP 52     Ryanair                      LGW-DUB          direct
+   9. GBP 54     Ryanair                      STN-BCN          direct
+  10. GBP 58     Ryanair                      STN-DUB          direct
+
+History: 1 day(s), low 37, high 37
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
