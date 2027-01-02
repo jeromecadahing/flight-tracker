@@ -2109,3 +2109,48 @@ Forecast needs at least 3 days of prices — keep it running.
 
 GOOD: this is at or near the lowest price in the last two weeks.
 
+===== 2027-01-02 14:09 UTC =====
+
+Cheapest London to USA today (2027-01-02) for 2027-02-01 returning 2027-02-08:
+  GBP 388  Brussels Airlines + United  LHR-BRU-EWR  (1 stop(s))
+
+  Top 10 cheapest:
+   1. GBP 388    Brussels Airlines + United   LHR-BRU-EWR      1 stop(s)
+   2. GBP 390    SWISS                        LCY-ZRH-EWR      1 stop(s)
+   3. GBP 397    Air Dolomiti + Lufthansa     LCY-FRA-EWR      1 stop(s)
+   4. GBP 399    SWISS + Lufthansa            LGW-ZRH-MUC-EWR  2 stop(s)
+   5. GBP 407    Finnair                      LHR-HEL-JFK      1 stop(s)
+   6. GBP 412    United                       LHR-EWR          direct
+   7. GBP 412    United                       LHR-EWR          direct
+   8. GBP 412    United                       LHR-EWR          direct
+   9. GBP 412    United                       LHR-EWR          direct
+  10. GBP 412    United                       LHR-EWR          direct
+
+History: 1 day(s), low 388, high 388
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
+
+Cheapest London to Europe today (2027-01-02) for 2027-02-01 returning 2027-02-08:
+  GBP 36  Ryanair  LTN-DUB  (direct)
+
+  Top 10 cheapest:
+   1. GBP 36     Ryanair                      LTN-DUB          direct
+   2. GBP 37     Ryanair                      STN-DUB          direct
+   3. GBP 37     Ryanair                      LTN-BCN          direct
+   4. GBP 39     Ryanair                      STN-BCN          direct
+   5. GBP 41     Wizz Air                     LTN-BCN          direct
+   6. GBP 42     Ryanair                      STN-BCN          direct
+   7. GBP 43     easyJet                      LTN-BCN          direct
+   8. GBP 45     Ryanair                      STN-BCN          direct
+   9. GBP 46     Ryanair                      STN-BCN          direct
+  10. GBP 48     Ryanair                      STN-BCN          direct
+
+History: 1 day(s), low 36, high 36
+
+Forecast needs at least 3 days of prices — keep it running.
+
+GOOD: this is at or near the lowest price in the last two weeks.
+
